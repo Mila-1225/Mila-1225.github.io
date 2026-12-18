@@ -210,13 +210,15 @@
             font-weight: bold;
             margin-bottom: 1rem;
             text-align: center;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.35);
         }
         
         .section-subtitle {
-            color: #64748b;
+            color: #e2e8f0;
             text-align: center;
             max-width: 600px;
             margin: 0 auto 3rem auto;
+            text-shadow: 0 1px 6px rgba(0,0,0,0.35);
         }
         /* Background video */
         .bg-video-wrap {
@@ -225,19 +227,19 @@
             z-index: 0;
             overflow: hidden;
             pointer-events: none;
-            background: #f8fafc;
+            background: #0f172a;
         }
         .bg-video {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            opacity: 0.4;
-            filter: saturate(0.3) brightness(1.05);
+            opacity: 0.55;
+            filter: saturate(0.4) brightness(0.7);
         }
         .bg-video-overlay {
             position: absolute;
             inset: 0;
-            background: rgba(248, 250, 252, 0.35);
+            background: rgba(15, 23, 42, 0.25);
         }
         body > nav,
         body > section,
@@ -247,7 +249,7 @@
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans overflow-x-hidden">
+<body class="bg-transparent text-slate-800 font-sans overflow-x-hidden">
     <!-- Background video -->
     <div class="bg-video-wrap" aria-hidden="true">
         <video class="bg-video" autoplay muted loop playsinline poster="">
@@ -258,7 +260,7 @@
 
 
     <!-- Navigation -->
-    <nav class="fixed top-0 w-full backdrop-blur-md bg-white/90 z-50 border-b border-slate-200 shadow-sm">
+    <nav class="fixed top-0 w-full backdrop-blur-md bg-white/30 z-50 border-b border-white/30 shadow-sm">
         <div class="max-w-7xl mx-auto flex justify-between items-center py-4 px-6">
             <!-- Logo -->
             <div class="flex items-center gap-3">
@@ -266,20 +268,20 @@
                     <span class="font-bold text-white">M</span>
                 </div>
                 <h1 class="text-2xl font-bold">
-                    Mila<span class="text-blue-600">.</span>
+                    Mila<span class="text-blue-300">.</span>
                 </h1>
             </div>
 
             <!-- Menu -->
             <ul class="flex gap-6 text-lg">
-                <li><a href="#home" class="text-slate-600 hover:text-blue-600 transition duration-300">Home</a></li>
-                <li><a href="#about" class="text-slate-600 hover:text-blue-600 transition duration-300">About</a></li>
-                <li><a href="#skills" class="text-slate-600 hover:text-blue-600 transition duration-300">Skills</a></li>
-                <li><a href="#certifications" class="text-slate-600 hover:text-blue-600 transition duration-300">Certifications</a></li>
-                <li><a href="#projects" class="text-slate-600 hover:text-blue-600 transition duration-300">Projects</a></li>
-                <li><a href="#internships" class="text-slate-600 hover:text-blue-600 transition duration-300">Internships</a></li>
-                <li><a href="#terminal" class="text-slate-600 hover:text-blue-600 transition duration-300">Terminal</a></li>
-                <li><a href="#contact" class="text-slate-600 hover:text-blue-600 transition duration-300">Contact</a></li>
+                <li><a href="#home" class="text-white/90 hover:text-blue-300 transition duration-300">Home</a></li>
+                <li><a href="#about" class="text-white/90 hover:text-blue-300 transition duration-300">About</a></li>
+                <li><a href="#skills" class="text-white/90 hover:text-blue-300 transition duration-300">Skills</a></li>
+                <li><a href="#certifications" class="text-white/90 hover:text-blue-300 transition duration-300">Certifications</a></li>
+                <li><a href="#projects" class="text-white/90 hover:text-blue-300 transition duration-300">Projects</a></li>
+                <li><a href="#internships" class="text-white/90 hover:text-blue-300 transition duration-300">Internships</a></li>
+                <li><a href="#terminal" class="text-white/90 hover:text-blue-300 transition duration-300">Terminal</a></li>
+                <li><a href="#contact" class="text-white/90 hover:text-blue-300 transition duration-300">Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -287,19 +289,19 @@
     <!-- ==================== HOME SECTION ==================== -->
     <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20 pb-32 relative overflow-hidden">
         <!-- Background gradient -->
-        <div class="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-blue-100/60"></div>
+        <div class="absolute inset-0 bg-transparent"></div>
         
         <div class="container max-w-6xl mx-auto relative z-10">
             <div class="flex flex-col md:flex-row items-center justify-between gap-12">
                 <!-- Text content -->
                 <div class="md:w-1/2 text-center md:text-left">
-                    <h2 class="text-5xl md:text-6xl font-bold mb-6">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6 text-white drop-shadow-lg">
                         Cybersecurity 
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-purple-300">
                             Professional
                         </span>
                     </h2>
-                    <p class="text-xl text-slate-600 mb-8 max-w-xl">
+                    <p class="text-xl text-slate-200 mb-8 max-w-xl">
                         Passionate about security, development, and creating solutions that make a difference.
                         Exploring the intersection of cybersecurity, programming, and ethical hacking.
                     </p>
@@ -320,7 +322,7 @@
                             <img src="assets/mila.png"
                                  alt="Mila" class="w-full h-full object-cover">
                         </div>
-                        <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-white border border-slate-200 shadow-lg rounded-full flex items-center justify-center text-blue-700 font-bold text-sm text-center leading-tight">
+                        <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-white/90 border border-slate-200 shadow-lg rounded-full flex items-center justify-center text-blue-700 font-bold text-sm text-center leading-tight">
                             Cyber<br>Security
                         </div>
                     </div>
@@ -330,12 +332,12 @@
     </section>
 
     <!-- ==================== ABOUT SECTION ==================== -->
-    <section id="about" class="section-container bg-white">
+    <section id="about" class="section-container">
         <div class="container max-w-4xl mx-auto">
-            <h2 class="section-title">
-                About <span class="text-blue-600">Me</span>
+            <h2 class="section-title text-white">
+                About <span class="text-blue-300">Me</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 A passionate cybersecurity student dedicated to building secure systems and protecting digital assets
             </p>
             
@@ -346,7 +348,7 @@
                     </div>
                 </div>
                 
-                <div class="lg:w-2/3 space-y-6 text-lg text-slate-600">
+                <div class="lg:w-2/3 space-y-6 text-lg text-slate-100 bg-black/20 backdrop-blur-sm rounded-2xl p-8">
                     <p>
                         I am a dedicated cybersecurity student with a strong focus on network security, 
                         ethical hacking, digital forensics, and secure software development. My journey 
@@ -379,39 +381,39 @@
     </section>
 
     <!-- ==================== SKILLS SECTION ==================== -->
-    <section id="skills" class="section-container bg-slate-50">
+    <section id="skills" class="section-container">
         <div class="container max-w-6xl mx-auto">
-            <h2 class="section-title">
-                Technical <span class="text-blue-600">Skills</span>
+            <h2 class="section-title text-white">
+                Technical <span class="text-blue-300">Skills</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 A comprehensive overview of my technical abilities across multiple domains
             </p>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Languages -->
-                <div class="skill-card bg-white p-8 rounded-2xl">
+                <div class="skill-card bg-white/75 backdrop-blur-sm p-8 rounded-2xl">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
                             <span class="text-blue-600 text-xl">{ }</span>
                         </div>
                         <h3 class="text-2xl font-bold">Programming Languages</h3>
                     </div>
-                    <ul class="no-bullets space-y-3">
+                    <ul class="no-bullets space-y-3 text-slate-700">
                         <li>Python</li><li>C/C++</li><li>HTML/CSS</li><li>JavaScript</li><li>Ruby</li>
                         <li>Go</li><li>Rust</li><li>SQL</li><li>Bash/Shell</li><li>PowerShell</li>
                     </ul>
                 </div>
                 
                 <!-- Cybersecurity -->
-                <div class="skill-card bg-white p-8 rounded-2xl">
+                <div class="skill-card bg-white/75 backdrop-blur-sm p-8 rounded-2xl">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center">
                             <span class="text-emerald-700 text-xl leading-none">&#x1F6E1;&#xFE0E;</span>
                         </div>
                         <h3 class="text-2xl font-bold">Cybersecurity Domains</h3>
                     </div>
-                    <ul class="no-bullets space-y-3">
+                    <ul class="no-bullets space-y-3 text-slate-700">
                         <li>Network Security</li><li>Penetration Testing</li><li>Vulnerability Assessment</li>
                         <li>Cryptography</li><li>Security Tools (Burp, Wireshark, Nmap)</li>
                         <li>Firewall Configuration</li><li>Incident Response</li><li>Risk Assessment</li>
@@ -420,14 +422,14 @@
                 </div>
                 
                 <!-- Tools & Technologies -->
-                <div class="skill-card bg-white p-8 rounded-2xl">
+                <div class="skill-card bg-white/75 backdrop-blur-sm p-8 rounded-2xl">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-10 h-10 bg-violet-100 rounded-lg flex items-center justify-center">
                             <span class="text-violet-700 text-xl leading-none">&#x2699;&#xFE0E;</span>
                         </div>
                         <h3 class="text-2xl font-bold">Tools & Technologies</h3>
                     </div>
-                    <ul class="no-bullets space-y-3">
+                    <ul class="no-bullets space-y-3 text-slate-700">
                         <li>Linux/Unix Systems</li><li>Git & Version Control</li><li>Docker</li>
                         <li>Metasploit Framework</li><li>Kali Linux</li><li>Wireshark</li>
                         <li>Burp Suite</li><li>Nmap</li><li>Virtualization (VMware, VirtualBox)</li>
@@ -438,23 +440,23 @@
             
             <!-- Soft Skills -->
             <div class="mt-12">
-                <h3 class="text-3xl font-bold mb-8 text-center">Soft <span class="text-blue-600">Skills</span></h3>
+                <h3 class="text-3xl font-bold mb-8 text-center">Soft <span class="text-blue-300">Skills</span></h3>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                    <div class="bg-white p-6 rounded-xl text-center">
-                        <h4 class="font-bold mb-2">Team Collaboration</h4>
-                        <p class="text-slate-500 text-sm">Working effectively in team environments</p>
+                    <div class="bg-white/75 backdrop-blur-sm p-6 rounded-xl text-center">
+                        <h4 class="font-bold mb-2 text-slate-800">Team Collaboration</h4>
+                        <p class="text-slate-600 text-sm">Working effectively in team environments</p>
                     </div>
-                    <div class="bg-white p-6 rounded-xl text-center">
-                        <h4 class="font-bold mb-2">Problem Solving</h4>
-                        <p class="text-slate-500 text-sm">Analytical thinking and solution design</p>
+                    <div class="bg-white/75 backdrop-blur-sm p-6 rounded-xl text-center">
+                        <h4 class="font-bold mb-2 text-slate-800">Problem Solving</h4>
+                        <p class="text-slate-600 text-sm">Analytical thinking and solution design</p>
                     </div>
-                    <div class="bg-white p-6 rounded-xl text-center">
-                        <h4 class="font-bold mb-2">Technical Documentation</h4>
-                        <p class="text-slate-500 text-sm">Clear documentation of processes and findings</p>
+                    <div class="bg-white/75 backdrop-blur-sm p-6 rounded-xl text-center">
+                        <h4 class="font-bold mb-2 text-slate-800">Technical Documentation</h4>
+                        <p class="text-slate-600 text-sm">Clear documentation of processes and findings</p>
                     </div>
-                    <div class="bg-white p-6 rounded-xl text-center">
-                        <h4 class="font-bold mb-2">Communication</h4>
-                        <p class="text-slate-500 text-sm">Clear articulation of technical concepts</p>
+                    <div class="bg-white/75 backdrop-blur-sm p-6 rounded-xl text-center">
+                        <h4 class="font-bold mb-2 text-slate-800">Communication</h4>
+                        <p class="text-slate-600 text-sm">Clear articulation of technical concepts</p>
                     </div>
                 </div>
             </div>
@@ -462,28 +464,28 @@
     </section>
 
     <!-- ==================== CERTIFICATIONS SECTION ==================== -->
-    <section id="certifications" class="section-container bg-white">
+    <section id="certifications" class="section-container">
         <div class="container max-w-6xl mx-auto">
-            <h2 class="section-title">
-                Certifications <span class="text-blue-600">&</span> Training
+            <h2 class="section-title text-white">
+                Certifications <span class="text-blue-300">&</span> Training
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 Industry-recognized certifications and ongoing learning initiatives
             </p>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Google Cybersecurity Certificate -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:border-blue-500 transition duration-300">
+                <div class="bg-white/75 backdrop-blur-sm p-8 rounded-2xl border border-white/40 hover:border-blue-500 transition duration-300">
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center">
 <span class="text-blue-700 text-xl leading-none">&#x1F512;&#xFE0E;</span>
                         </div>
                         <div>
                             <h3 class="text-xl font-bold text-blue-600">Google Cybersecurity Certificate</h3>
-                            <p class="text-slate-500 text-sm">Completed in 2024</p>
+                            <p class="text-slate-600 text-sm">Completed in 2024</p>
                         </div>
                     </div>
-                    <p class="text-slate-600 mb-4">
+                    <p class="text-slate-700 mb-4">
                         Comprehensive foundation in cybersecurity principles, tools, and best practices
                     </p>
                     <ul class="text-slate-500 text-sm space-y-2">
@@ -494,17 +496,17 @@
                 </div>
                 
                 <!-- CEH (Learning) -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:border-blue-500 transition duration-300">
+                <div class="bg-white/75 backdrop-blur-sm p-8 rounded-2xl border border-white/40 hover:border-blue-500 transition duration-300">
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-16 h-16 bg-emerald-100 rounded-xl flex items-center justify-center">
 <span class="text-emerald-700 text-xl leading-none">&#x25CE;</span>
                         </div>
                         <div>
                             <h3 class="text-xl font-bold text-emerald-600">EC-Council CEH</h3>
-                            <p class="text-slate-500 text-sm">Currently Learning (70% Complete)</p>
+                            <p class="text-slate-600 text-sm">Currently Learning (70% Complete)</p>
                         </div>
                     </div>
-                    <p class="text-slate-600 mb-4">
+                    <p class="text-slate-700 mb-4">
                         Ethical Hacking and Penetration Testing methodologies and tools
                     </p>
                     <div class="mb-4">
@@ -521,17 +523,17 @@
                 </div>
                 
                 <!-- Cisco Networking -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:border-blue-500 transition duration-300">
+                <div class="bg-white/75 backdrop-blur-sm p-8 rounded-2xl border border-white/40 hover:border-blue-500 transition duration-300">
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-16 h-16 bg-violet-100 rounded-xl flex items-center justify-center">
 <span class="text-violet-700 text-xl leading-none">&#x1F310;&#xFE0E;</span>
                         </div>
                         <div>
                             <h3 class="text-xl font-bold text-violet-600">Cisco Networking Basics</h3>
-                            <p class="text-slate-500 text-sm">Completed in 2023</p>
+                            <p class="text-slate-600 text-sm">Completed in 2023</p>
                         </div>
                     </div>
-                    <p class="text-slate-600 mb-4">
+                    <p class="text-slate-700 mb-4">
                         Fundamental networking concepts and Cisco device configuration
                     </p>
                     <ul class="text-slate-500 text-sm space-y-2">
@@ -544,20 +546,20 @@
             </div>
             
             <!-- Additional Training -->
-            <div class="mt-12 bg-white rounded-2xl p-8 border border-slate-200">
-                <h3 class="text-2xl font-bold mb-6 text-center">Additional <span class="text-blue-600">Training</span></h3>
+            <div class="mt-12 bg-white/75 backdrop-blur-sm rounded-2xl p-8 border border-white/40">
+                <h3 class="text-2xl font-bold mb-6 text-center">Additional <span class="text-blue-300">Training</span></h3>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div class="text-center p-4">
                         <h4 class="font-bold mb-2">TryHackMe</h4>
-                        <p class="text-slate-500 text-sm">Active learner with 50+ rooms completed</p>
+                        <p class="text-slate-600 text-sm">Active learner with 50+ rooms completed</p>
                     </div>
                     <div class="text-center p-4">
                         <h4 class="font-bold mb-2">HackTheBox</h4>
-                        <p class="text-slate-500 text-sm">Regular CTF and challenge participation</p>
+                        <p class="text-slate-600 text-sm">Regular CTF and challenge participation</p>
                     </div>
                     <div class="text-center p-4">
                         <h4 class="font-bold mb-2">Self-Study</h4>
-                        <p class="text-slate-500 text-sm">Continuous learning through books and online resources</p>
+                        <p class="text-slate-600 text-sm">Continuous learning through books and online resources</p>
                     </div>
                 </div>
             </div>
@@ -565,12 +567,12 @@
     </section>
 
     <!-- ==================== PROJECTS SECTION ==================== -->
-    <section id="projects" class="section-container bg-slate-50">
+    <section id="projects" class="section-container">
         <div class="container max-w-6xl mx-auto">
-            <h2 class="section-title">
-                Featured <span class="text-blue-600">Projects</span>
+            <h2 class="section-title text-white">
+                Featured <span class="text-blue-300">Projects</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 Hands-on projects demonstrating cybersecurity and development skills
             </p>
             
@@ -585,7 +587,7 @@
                         </div>
                         <div class="lg:w-2/3">
                             <h3 class="text-2xl font-bold mb-3">Jewellery Accounting Software</h3>
-                            <p class="text-slate-600 mb-6">
+                            <p class="text-slate-700 mb-6">
                                 A comprehensive Flask-based web application designed for jewellery business management. 
                                 Features include purchase/sales tracking, inventory management, customer database, 
                                 and automated financial reporting.
@@ -602,11 +604,11 @@
                                 </ul>
                             </div>
                             <div class="flex flex-wrap gap-3">
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Python</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Flask</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">SQLite</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">HTML/CSS</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">JavaScript</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Python</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Flask</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">SQLite</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">HTML/CSS</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">JavaScript</span>
                             </div>
                             <div class="flex gap-4 mt-6">
                                 <a href="https://github.com/Mila-1225/jewellary-accounting-software" 
@@ -633,7 +635,7 @@
                         </div>
                         <div class="lg:w-2/3">
                             <h3 class="text-2xl font-bold mb-3">Mila Restaurant Management System</h3>
-                            <p class="text-slate-600 mb-6">
+                            <p class="text-slate-700 mb-6">
                                 A Ruby-based restaurant management application featuring order processing, 
                                 inventory management, staff scheduling, and customer feedback systems. 
                                 Designed with security and efficiency in mind.
@@ -650,11 +652,11 @@
                                 </ul>
                             </div>
                             <div class="flex flex-wrap gap-3">
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Ruby</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Rails</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">PostgreSQL</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Bootstrap</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">JavaScript</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Ruby</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Rails</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">PostgreSQL</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Bootstrap</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">JavaScript</span>
                             </div>
                             <div class="flex gap-4 mt-6">
                                 <a href="https://github.com/Mila-1225/jewellary-accounting-software" 
@@ -681,7 +683,7 @@
                         </div>
                         <div class="lg:w-2/3">
                             <h3 class="text-2xl font-bold mb-3">Cybersecurity CLI Toolkit</h3>
-                            <p class="text-slate-600 mb-6">
+                            <p class="text-slate-700 mb-6">
                                 A collection of command-line tools for security analysis, network scanning, 
                                 and vulnerability assessment. Built with Python and designed for security 
                                 professionals and enthusiasts.
@@ -698,11 +700,11 @@
                                 </ul>
                             </div>
                             <div class="flex flex-wrap gap-3">
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Python</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Bash</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Security Tools</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">CLI Development</span>
-                                <span class="px-3 py-1 bg-white rounded-full text-sm">Linux</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Python</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Bash</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Security Tools</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">CLI Development</span>
+                                <span class="px-3 py-1 bg-white/80 rounded-full text-sm text-slate-700">Linux</span>
                             </div>
                             <div class="flex gap-4 mt-6">
                                 <button onclick="openVideo('assets/videos/project3.mp4')" 
@@ -722,36 +724,36 @@
     </section>
 
     <!-- ==================== INTERNSHIPS SECTION ==================== -->
-    <section id="internships" class="section-container bg-white">
+    <section id="internships" class="section-container">
         <div class="container max-w-6xl mx-auto">
-            <h2 class="section-title">
-                Internship <span class="text-blue-600">Experience</span>
+            <h2 class="section-title text-white">
+                Internship <span class="text-blue-300">Experience</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 Practical industry experience in cybersecurity roles
             </p>
             
             <div class="space-y-8">
                 <!-- Internship 1 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:border-blue-500 transition duration-300">
+                <div class="bg-white/75 backdrop-blur-sm p-8 rounded-2xl border border-white/40 hover:border-blue-500 transition duration-300">
                     <div class="flex flex-col md:flex-row md:items-center justify-between mb-6">
                         <div>
                             <h3 class="text-2xl font-bold text-blue-600">Cybersecurity Intern</h3>
                             <h4 class="text-xl text-slate-600 mb-2">TechSecure Labs</h4>
-                            <p class="text-slate-500">June 2023 – August 2023 (3 months)</p>
+                            <p class="text-slate-300">June 2023 – August 2023 (3 months)</p>
                         </div>
                         <div class="mt-4 md:mt-0">
                             <span class="px-4 py-2 bg-blue-100 text-blue-600 rounded-full font-semibold">Full-time</span>
                         </div>
                     </div>
                     
-                    <p class="text-slate-600 mb-6">
+                    <p class="text-slate-700 mb-6">
                         Gained hands-on experience in enterprise security operations, working alongside 
                         senior security analysts to monitor, detect, and respond to security incidents.
                     </p>
                     
                     <div class="mb-6">
-                        <h4 class="font-bold mb-3 text-emerald-600">Key Responsibilities:</h4>
+                        <h4 class="font-bold mb-3 text-emerald-700">Key Responsibilities:</h4>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-700 mt-1 text-sm">&#x2713;</span>
@@ -794,25 +796,25 @@
                 </div>
                 
                 <!-- Internship 2 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:border-blue-500 transition duration-300">
+                <div class="bg-white/75 backdrop-blur-sm p-8 rounded-2xl border border-white/40 hover:border-blue-500 transition duration-300">
                     <div class="flex flex-col md:flex-row md:items-center justify-between mb-6">
                         <div>
                             <h3 class="text-2xl font-bold text-emerald-600">Network Security Intern</h3>
                             <h4 class="text-xl text-slate-600 mb-2">NetTech Solutions</h4>
-                            <p class="text-slate-500">December 2023 – February 2024 (3 months)</p>
+                            <p class="text-slate-300">December 2023 – February 2024 (3 months)</p>
                         </div>
                         <div class="mt-4 md:mt-0">
                             <span class="px-4 py-2 bg-emerald-100 text-emerald-600 rounded-full font-semibold">Full-time</span>
                         </div>
                     </div>
                     
-                    <p class="text-slate-600 mb-6">
+                    <p class="text-slate-700 mb-6">
                         Focused on network security operations, gaining practical experience in network 
                         hardening, security auditing, and intrusion detection systems.
                     </p>
                     
                     <div class="mb-6">
-                        <h4 class="font-bold mb-3 text-emerald-600">Key Responsibilities:</h4>
+                        <h4 class="font-bold mb-3 text-emerald-700">Key Responsibilities:</h4>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-700 mt-1 text-sm">&#x2713;</span>
@@ -858,16 +860,16 @@
     </section>
 
     <!-- ==================== RESUME SECTION ==================== -->
-    <section id="resume" class="section-container bg-slate-50">
+    <section id="resume" class="section-container">
         <div class="container max-w-4xl mx-auto text-center">
-            <h2 class="section-title">
-                Download <span class="text-blue-600">Resume</span>
+            <h2 class="section-title text-white">
+                Download <span class="text-blue-300">Resume</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 Get a comprehensive overview of my experience, skills, and qualifications
             </p>
             
-            <div class="bg-white rounded-2xl p-8 border border-slate-200 max-w-2xl mx-auto">
+            <div class="bg-white/75 backdrop-blur-sm rounded-2xl p-8 border border-white/40 max-w-2xl mx-auto">
                 <div class="w-16 h-16 mx-auto mb-6 bg-blue-50 border border-blue-200 rounded-xl flex items-center justify-center text-blue-700 text-2xl">&#x1F5CE;&#xFE0E;</div>
                 <h3 class="text-2xl font-bold mb-4">Mila - Cybersecurity Professional</h3>
                 <p class="text-slate-500 mb-8">
@@ -876,17 +878,17 @@
                 </p>
                 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <div class="bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-white/40">
                         <h4 class="font-bold mb-1">Education</h4>
-                        <p class="text-slate-500 text-sm">Cybersecurity Student</p>
+                        <p class="text-slate-600 text-sm">Cybersecurity Student</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <div class="bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-white/40">
                         <h4 class="font-bold mb-1">Skills</h4>
-                        <p class="text-slate-500 text-sm">15+ Technical Skills</p>
+                        <p class="text-slate-600 text-sm">15+ Technical Skills</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <div class="bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-white/40">
                         <h4 class="font-bold mb-1">Certifications</h4>
-                        <p class="text-slate-500 text-sm">3+ Certifications</p>
+                        <p class="text-slate-600 text-sm">3+ Certifications</p>
                     </div>
                 </div>
                 
@@ -904,12 +906,12 @@
     </section>
 
     <!-- ==================== TERMINAL SECTION ==================== -->
-    <section id="terminal" class="section-container bg-white">
+    <section id="terminal" class="section-container">
         <div class="container max-w-6xl mx-auto">
-            <h2 class="section-title">
-                Interactive <span class="text-blue-600">Terminal</span>
+            <h2 class="section-title text-white">
+                Interactive <span class="text-blue-300">Terminal</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 Try running commands in this simulated terminal. Type commands to explore or run the Snake game!
             </p>
 
@@ -947,7 +949,7 @@
                             <span class="prompt">mila@portfolio</span>:<span class="directory">~/terminal</span>$ 
                             <span class="command">cat skills.txt | head -5</span>
                         </div>
-                        <div class="text-slate-600 mb-4">
+                        <div class="text-slate-200 mb-4">
                             <div>• Python Development</div>
                             <div>• Network Security</div>
                             <div>• Penetration Testing</div>
@@ -984,30 +986,30 @@
                         <canvas id="snake-canvas" width="500" height="400"></canvas>
                     </div>
                     
-                    <div class="bg-white rounded-lg p-4">
+                    <div class="bg-white/75 backdrop-blur-sm rounded-lg p-4">
                         <h4 class="font-bold mb-2 text-blue-300">Game Controls:</h4>
                         <div class="grid grid-cols-2 gap-4 text-sm">
                             <div class="flex items-center gap-2">
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">W</span> 
-                                <span class="text-slate-500">or</span>
+                                <span class="text-slate-300">or</span>
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">↑</span>
                                 <span class="ml-2">Move Up</span>
                             </div>
                             <div class="flex items-center gap-2">
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">S</span> 
-                                <span class="text-slate-500">or</span>
+                                <span class="text-slate-300">or</span>
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">↓</span>
                                 <span class="ml-2">Move Down</span>
                             </div>
                             <div class="flex items-center gap-2">
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">A</span> 
-                                <span class="text-slate-500">or</span>
+                                <span class="text-slate-300">or</span>
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">←</span>
                                 <span class="ml-2">Move Left</span>
                             </div>
                             <div class="flex items-center gap-2">
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">D</span> 
-                                <span class="text-slate-500">or</span>
+                                <span class="text-slate-300">or</span>
                                 <span class="bg-slate-200 px-2 py-1 rounded font-mono">→</span>
                                 <span class="ml-2">Move Right</span>
                             </div>
@@ -1025,29 +1027,29 @@
             <div class="mt-12 bg-white rounded-xl p-6 border border-slate-200">
                 <h4 class="text-xl font-bold mb-4">Try these terminal commands:</h4>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <div class="bg-white/70 p-4 rounded-lg border border-white/40">
                         <div class="font-mono text-emerald-600 mb-2">./rungame</div>
-                        <p class="text-slate-500 text-sm">Starts the Snake game</p>
+                        <p class="text-slate-600 text-sm">Starts the Snake game</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <div class="bg-white/70 p-4 rounded-lg border border-white/40">
                         <div class="font-mono text-emerald-600 mb-2">help</div>
-                        <p class="text-slate-500 text-sm">Show all available commands</p>
+                        <p class="text-slate-600 text-sm">Show all available commands</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <div class="bg-white/70 p-4 rounded-lg border border-white/40">
                         <div class="font-mono text-emerald-600 mb-2">clear</div>
-                        <p class="text-slate-500 text-sm">Clear the terminal screen</p>
+                        <p class="text-slate-600 text-sm">Clear the terminal screen</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <div class="bg-white/70 p-4 rounded-lg border border-white/40">
                         <div class="font-mono text-emerald-600 mb-2">skills</div>
-                        <p class="text-slate-500 text-sm">Display technical skills</p>
+                        <p class="text-slate-600 text-sm">Display technical skills</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <div class="bg-white/70 p-4 rounded-lg border border-white/40">
                         <div class="font-mono text-emerald-600 mb-2">ls</div>
-                        <p class="text-slate-500 text-sm">List directory contents</p>
+                        <p class="text-slate-600 text-sm">List directory contents</p>
                     </div>
-                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <div class="bg-white/70 p-4 rounded-lg border border-white/40">
                         <div class="font-mono text-emerald-600 mb-2">whoami</div>
-                        <p class="text-slate-500 text-sm">Show current user</p>
+                        <p class="text-slate-600 text-sm">Show current user</p>
                     </div>
                 </div>
             </div>
@@ -1055,12 +1057,12 @@
     </section>
 
     <!-- ==================== CONTACT SECTION ==================== -->
-    <section id="contact" class="section-container bg-slate-50">
+    <section id="contact" class="section-container">
         <div class="container max-w-6xl mx-auto">
-            <h2 class="section-title">
-                Get In <span class="text-blue-600">Touch</span>
+            <h2 class="section-title text-white">
+                Get In <span class="text-blue-300">Touch</span>
             </h2>
-            <p class="section-subtitle">
+            <p class="section-subtitle text-slate-200">
                 Feel free to reach out for collaborations, opportunities, or just to say hello!
             </p>
             
@@ -1075,8 +1077,8 @@
                             </div>
                             <div>
                                 <h4 class="font-bold mb-1">Email</h4>
-                                <p class="text-slate-500">mila.6657.2005@gmail.com</p>
-                                <p class="text-slate-500 text-sm">Typically respond within 24 hours</p>
+                                <p class="text-slate-300">mila.6657.2005@gmail.com</p>
+                                <p class="text-slate-600 text-sm">Typically respond within 24 hours</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-4">
@@ -1090,7 +1092,7 @@
                                    class="text-blue-600 hover:text-blue-300">
                                     github.com/Demonjokerwarrior
                                 </a>
-                                <p class="text-slate-500 text-sm">View my projects and contributions</p>
+                                <p class="text-slate-600 text-sm">View my projects and contributions</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-4">
@@ -1099,8 +1101,8 @@
                             </div>
                             <div>
                                 <h4 class="font-bold mb-1">Location</h4>
-                                <p class="text-slate-500">Cybersecurity Student</p>
-                                <p class="text-slate-500 text-sm">Available for remote opportunities</p>
+                                <p class="text-slate-300">Cybersecurity Student</p>
+                                <p class="text-slate-600 text-sm">Available for remote opportunities</p>
                             </div>
                         </div>
                     </div>
@@ -1173,9 +1175,9 @@
                         <div class="w-10 h-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center">
                             <span class="font-bold text-white">M</span>
                         </div>
-                        <h2 class="text-2xl font-bold">Mila<span class="text-blue-600">.</span></h2>
+                        <h2 class="text-2xl font-bold">Mila<span class="text-blue-300">.</span></h2>
                     </div>
-                    <p class="text-slate-500">Cybersecurity Student & Developer</p>
+                    <p class="text-slate-300">Cybersecurity Student & Developer</p>
                 </div>
                 
                 <div class="flex flex-wrap gap-6 justify-center">
@@ -1308,7 +1310,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             case 'ls':
                 addTerminalLine(`
-                    <div class="text-slate-500">
+                    <div class="text-slate-300">
                         <div>-rwxr-xr-x rungame</div>
                         <div>-rw-r--r-- skills.txt</div>
                     </div>
@@ -1334,7 +1336,7 @@ document.addEventListener('DOMContentLoaded', function () {
             default:
                 addTerminalLine(`
                     <span class="text-red-400">bash: ${cmd}: command not found</span><br>
-                    <span class="text-slate-500">Type 'help' for available commands</span>
+                    <span class="text-slate-300">Type 'help' for available commands</span>
                 `);
         }
     }
