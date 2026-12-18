@@ -10,6 +10,8 @@
     <!-- GSAP for animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     
     <!-- Custom Styles -->
     <style>
@@ -566,7 +568,7 @@
                 Featured <span class="text-blue-400">Projects</span>
             </h2>
             <p class="section-subtitle">
-                Hands-on projects demonstrating cybersecurity and development skills
+                All public GitHub projects, from machine learning and real-time apps to web and accessibility tools
             </p>
             
             <div class="space-y-12">
@@ -575,139 +577,293 @@
                     <div class="flex flex-col lg:flex-row gap-8 items-start">
                         <div class="lg:w-1/3">
                             <div class="w-full h-48 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-xl flex items-center justify-center">
-                                <span class="text-white text-4xl font-bold">JS</span>
+                                <i class="fa-solid fa-gem text-white text-6xl" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="lg:w-2/3">
                             <h3 class="text-2xl font-bold mb-3">Jewellery Accounting Software</h3>
                             <p class="text-white mb-6">
-                                A comprehensive Flask-based web application designed for jewellery business management. 
-                                Features include purchase/sales tracking, inventory management, customer database, 
-                                and automated financial reporting.
+                                A web application for jewellery business management with sales tracking, inventory control, customer records, and automated reporting.
                             </p>
                             <div class="mb-6">
                                 <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
                                 <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
-                                    <li>• Secure user authentication</li>
-                                    <li>• Real-time inventory tracking</li>
-                                    <li>• Automated sales reports</li>
-                                    <li>• Customer relationship management</li>
-                                    <li>• Data backup and recovery</li>
+                                    <li>• Purchase and sales tracking</li>
+                                    <li>• Real-time inventory management</li>
+                                    <li>• Customer database</li>
+                                    <li>• Automated financial reports</li>
+                                    <li>• Secure authentication</li>
                                     <li>• Role-based access control</li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">TypeScript</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">JavaScript</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">CSS</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Docker</span>
+                            </div>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/Jewellery-Accounting-Software" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card p-8 rounded-2xl">
+                    <div class="flex flex-col lg:flex-row gap-8 items-start">
+                        <div class="lg:w-1/3">
+                            <div class="w-full h-48 bg-gradient-to-r from-purple-600 to-indigo-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-hands-asl-interpreting text-white text-6xl" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="lg:w-2/3">
+                            <h3 class="text-2xl font-bold mb-3">Sign Language to Text Converter</h3>
+                            <p class="text-white mb-6">
+                                SignBridge uses a webcam and MediaPipe Hands to convert sign gestures into text, with text-to-sign playback and gesture training tools.
+                            </p>
+                            <div class="mb-6">
+                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
+                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
+                                    <li>• Real-time sign-to-text recognition</li>
+                                    <li>• Text-to-sign landmark animation</li>
+                                    <li>• Train and test custom gestures</li>
+                                    <li>• Webcam-based live recognition</li>
+                                    <li>• Saved text and JSON gesture sessions</li>
+                                    <li>• Flask web interface</li>
                                 </ul>
                             </div>
                             <div class="flex flex-wrap gap-3">
                                 <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Python</span>
                                 <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Flask</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">SQLite</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">MediaPipe</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">OpenCV</span>
                                 <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML/CSS</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">JavaScript</span>
                             </div>
-                            <div class="flex gap-4 mt-6">
-                                <a href="https://github.com/Mila-1225/jewellary-accounting-software" 
-                                   target="_blank" 
-                                   class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">
-                                    View on GitHub
-                                </a>
-                                <button onclick="openVideo('assets/videos/project1.mp4')" 
-                                        class="px-6 py-3 border border-blue-500 text-blue-600 hover:bg-blue-50 rounded-lg font-semibold transition duration-300">
-                                    Live Demo
-                                </button>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/sign-language-to-text-conveter" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Project 2 -->
-                <div class="project-card glass-card p-8 rounded-2xl">
-                    <div class="flex flex-col lg:flex-row gap-8 items-start">
-                        <div class="lg:w-1/3">
-                            <div class="w-full h-48 bg-gradient-to-r from-red-600 to-pink-500 rounded-xl flex items-center justify-center">
-                                <span class="text-white text-4xl font-bold">RB</span>
-                            </div>
-                        </div>
-                        <div class="lg:w-2/3">
-                            <h3 class="text-2xl font-bold mb-3">Mila Restaurant Management System</h3>
-                            <p class="text-white mb-6">
-                                A Ruby-based restaurant management application featuring order processing, 
-                                inventory management, staff scheduling, and customer feedback systems. 
-                                Designed with security and efficiency in mind.
-                            </p>
-                            <div class="mb-6">
-                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
-                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
-                                    <li>• Order tracking system</li>
-                                    <li>• Inventory management</li>
-                                    <li>• Staff scheduling interface</li>
-                                    <li>• Customer feedback module</li>
-                                    <li>• Sales analytics dashboard</li>
-                                    <li>• Secure payment processing</li>
-                                </ul>
-                            </div>
-                            <div class="flex flex-wrap gap-3">
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Ruby</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Rails</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">PostgreSQL</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Bootstrap</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">JavaScript</span>
-                            </div>
-                            <div class="flex gap-4 mt-6">
-                                <a href="https://github.com/Mila-1225/jewellary-accounting-software" 
-                                   target="_blank" 
-                                   class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">
-                                    View on GitHub
-                                </a>
-                                <button onclick="openVideo('assets/videos/project2.mp4')" 
-                                        class="px-6 py-3 border border-blue-500 text-blue-600 hover:bg-blue-50 rounded-lg font-semibold transition duration-300">
-                                    Live Demo
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
+
                 <!-- Project 3 -->
                 <div class="project-card glass-card p-8 rounded-2xl">
                     <div class="flex flex-col lg:flex-row gap-8 items-start">
                         <div class="lg:w-1/3">
-                            <div class="w-full h-48 bg-gradient-to-r from-green-600 to-emerald-500 rounded-xl flex items-center justify-center">
-                                <span class="text-white text-4xl font-bold">CL</span>
+                            <div class="w-full h-48 bg-gradient-to-r from-pink-600 to-rose-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-cake-candles text-white text-6xl" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="lg:w-2/3">
-                            <h3 class="text-2xl font-bold mb-3">Cybersecurity CLI Toolkit</h3>
+                            <h3 class="text-2xl font-bold mb-3">Cake Shop Management System</h3>
                             <p class="text-white mb-6">
-                                A collection of command-line tools for security analysis, network scanning, 
-                                and vulnerability assessment. Built with Python and designed for security 
-                                professionals and enthusiasts.
+                                A Flask-based cake shop application where customers browse cakes, customize designs, place orders, and track orders online.
                             </p>
                             <div class="mb-6">
-                                <h4 class="font-bold mb-2 text-blue-400">Tools Included:</h4>
+                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
                                 <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
-                                    <li>• Network port scanner</li>
-                                    <li>• Vulnerability scanner</li>
-                                    <li>• Password strength checker</li>
-                                    <li>• Log analysis tool</li>
-                                    <li>• Encryption/decryption utilities</li>
-                                    <li>• System hardening scripts</li>
+                                    <li>• Browse and customize cake designs</li>
+                                    <li>• Online ordering and cart management</li>
+                                    <li>• Order tracking and reviews</li>
+                                    <li>• Admin dashboard</li>
+                                    <li>• Baker dashboard</li>
+                                    <li>• Baking progress updates</li>
                                 </ul>
                             </div>
                             <div class="flex flex-wrap gap-3">
                                 <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Python</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Bash</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Security Tools</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">CLI Development</span>
-                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Linux</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Flask</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">CSS</span>
                             </div>
-                            <div class="flex gap-4 mt-6">
-                                <button onclick="openVideo('assets/videos/project3.mp4')" 
-                                        class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">
-                                    View Demo
-                                </button>
-                                <a href="#" 
-                                   class="px-6 py-3 border border-blue-500 text-blue-600 hover:bg-blue-50 rounded-lg font-semibold transition duration-300">
-                                    Coming Soon
-                                </a>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/Cake-Shop-Management-System" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card p-8 rounded-2xl">
+                    <div class="flex flex-col lg:flex-row gap-8 items-start">
+                        <div class="lg:w-1/3">
+                            <div class="w-full h-48 bg-gradient-to-r from-amber-600 to-orange-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-face-smile-beam text-white text-6xl" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="lg:w-2/3">
+                            <h3 class="text-2xl font-bold mb-3">Face Recognition Attendance System</h3>
+                            <p class="text-white mb-6">
+                                A Flask and computer vision application that automates attendance by detecting and recognizing faces through a webcam in real time.
+                            </p>
+                            <div class="mb-6">
+                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
+                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
+                                    <li>• Webcam face detection and recognition</li>
+                                    <li>• Real-time attendance recording</li>
+                                    <li>• Group management</li>
+                                    <li>• Face enrollment</li>
+                                    <li>• Attendance export</li>
+                                    <li>• Flask web interface</li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Python</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Flask</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Computer Vision</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML/CSS</span>
+                            </div>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/Face-Recognition-Attendance-Management-System" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card p-8 rounded-2xl">
+                    <div class="flex flex-col lg:flex-row gap-8 items-start">
+                        <div class="lg:w-1/3">
+                            <div class="w-full h-48 bg-gradient-to-r from-sky-600 to-blue-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-pills text-white text-6xl" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="lg:w-2/3">
+                            <h3 class="text-2xl font-bold mb-3">Medicine Price Comparison Website</h3>
+                            <p class="text-white mb-6">
+                                A web application that helps users search and compare medicine prices across pharmacies, find nearby stores, and manage inventory.
+                            </p>
+                            <div class="mb-6">
+                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
+                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
+                                    <li>• Search and compare medicine prices</li>
+                                    <li>• Find nearby medical stores</li>
+                                    <li>• Store inventory management</li>
+                                    <li>• Administrator store approvals</li>
+                                    <li>• Pharmacy data management</li>
+                                    <li>• Customer-friendly price discovery</li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Python</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Web Development</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Database</span>
+                            </div>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/Medicine-Price-Comparison-Website" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card p-8 rounded-2xl">
+                    <div class="flex flex-col lg:flex-row gap-8 items-start">
+                        <div class="lg:w-1/3">
+                            <div class="w-full h-48 bg-gradient-to-r from-violet-600 to-fuchsia-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-utensils text-white text-6xl" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="lg:w-2/3">
+                            <h3 class="text-2xl font-bold mb-3">Restaurant Website</h3>
+                            <p class="text-white mb-6">
+                                A restaurant website project hosted on GitHub.
+                            </p>
+                            <div class="mb-6">
+                                <h4 class="font-bold mb-2 text-blue-400">Project Details:</h4>
+                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
+                                    <li>• Public GitHub repository</li>
+                                    <li>• Frontend website concept</li>
+                                    <li>• Restaurant-focused interface</li>
+                                    <li>• Web development practice</li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Web Development</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Frontend</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">GitHub Repository</span>
+                            </div>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/restaurent-website" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card p-8 rounded-2xl">
+                    <div class="flex flex-col lg:flex-row gap-8 items-start">
+                        <div class="lg:w-1/3">
+                            <div class="w-full h-48 bg-gradient-to-r from-cyan-600 to-blue-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-droplet text-white text-6xl" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="lg:w-2/3">
+                            <h3 class="text-2xl font-bold mb-3">Water Scarcity Predictor</h3>
+                            <p class="text-white mb-6">
+                                A Flask machine learning web application that predicts water scarcity conditions from rainfall, population, temperature, and water usage data.
+                            </p>
+                            <div class="mb-6">
+                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
+                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
+                                    <li>• Trained model with real-time predictions</li>
+                                    <li>• Input form for environmental and population factors</li>
+                                    <li>• Prediction result page</li>
+                                    <li>• Flask web interface</li>
+                                    <li>• Lightweight scikit-learn workflow</li>
+                                    <li>• Easy local setup</li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Python</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Flask</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">NumPy</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">scikit-learn</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Pickle</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML/CSS</span>
+                            </div>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/water_scarcity_predictor" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card p-8 rounded-2xl">
+                    <div class="flex flex-col lg:flex-row gap-8 items-start">
+                        <div class="lg:w-1/3">
+                            <div class="w-full h-48 bg-gradient-to-r from-red-600 to-purple-500 rounded-xl flex items-center justify-center">
+                                <i class="fa-solid fa-film text-white text-6xl" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="lg:w-2/3">
+                            <h3 class="text-2xl font-bold mb-3">Movie Streaming Watch Party</h3>
+                            <p class="text-white mb-6">
+                                A Flask and Socket.IO movie platform with account login, video uploads, shared watch rooms, synchronized playback, and live chat.
+                            </p>
+                            <div class="mb-6">
+                                <h4 class="font-bold mb-2 text-blue-400">Key Features:</h4>
+                                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-white">
+                                    <li>• User registration and password login</li>
+                                    <li>• Movie upload and library management</li>
+                                    <li>• Rooms with shareable access codes</li>
+                                    <li>• Synchronized play, pause, and seek controls</li>
+                                    <li>• Live chat, typing indicators, and user lists</li>
+                                    <li>• Active room listing and movie deletion</li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Python</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Flask</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Flask-SocketIO</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">WebSockets</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML/CSS</span>
+                                <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">JSON</span>
+                            </div>
+                            <div class="mt-6">
+                                <a href="https://github.com/Mila-1225/movie-strimming" target="_blank" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition duration-300">View on GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -723,7 +879,7 @@
                 Internship <span class="text-blue-400">Experience</span>
             </h2>
             <p class="section-subtitle">
-                Practical industry experience in cybersecurity roles
+                Practical internship experience in networking, software testing, and web development
             </p>
             
             <div class="space-y-8">
@@ -731,120 +887,113 @@
                 <div class="glass-card p-8 rounded-2xl transition duration-300">
                     <div class="flex flex-col md:flex-row md:items-center justify-between mb-6">
                         <div>
-                            <h3 class="text-2xl font-bold text-blue-400">Cybersecurity Intern</h3>
-                            <h4 class="text-xl text-white mb-2">TechSecure Labs</h4>
-                            <p class="text-slate-100">June 2023 – August 2023 (3 months)</p>
+                            <h3 class="text-2xl font-bold text-blue-400">Network Internship</h3>
+                            <h4 class="text-xl text-white mb-2">Rathinam College of Arts and Science</h4>
+                            <p class="text-slate-100">Duration: November 2024 – February 2025</p>
+                            <p class="text-slate-100 text-sm mt-1">Domain: Networking</p>
                         </div>
                         <div class="mt-4 md:mt-0">
-                            <span class="px-4 py-2 bg-blue-100 text-blue-600 rounded-full font-semibold">Full-time</span>
+                            <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full font-semibold">Internship 1</span>
                         </div>
                     </div>
-                    
-                    <p class="text-white mb-6">
-                        Gained hands-on experience in enterprise security operations, working alongside 
-                        senior security analysts to monitor, detect, and respond to security incidents.
-                    </p>
-                    
+
                     <div class="mb-6">
-                        <h4 class="font-bold mb-3 text-emerald-300">Key Responsibilities:</h4>
+                        <h4 class="font-bold mb-3 text-emerald-300">Work and Responsibilities:</h4>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Performed vulnerability scanning and basic penetration testing on internal systems</span>
+                                <span>Learned live network workflows</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Configured and monitored firewall rules and security policies</span>
+                                <span>Worked on basic network configuration</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Analyzed SIEM logs for security incidents and anomalies</span>
+                                <span>Configured IP addresses</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Documented security incidents and assisted in creating mitigation plans</span>
+                                <span>Learned network segmentation for different departments</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Participated in security awareness training for employees</span>
+                                <span>Worked with subnet configuration</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Assisted in security policy review and updates</span>
+                                <span>Used Cisco Packet Tracer for network simulation</span>
                             </li>
                         </ul>
                     </div>
-                    
+
                     <div>
-                        <h4 class="font-bold mb-3 text-blue-400">Technologies Used:</h4>
+                        <h4 class="font-bold mb-3 text-blue-400">Skills:</h4>
                         <div class="flex flex-wrap gap-3">
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Nessus</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Splunk</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Wireshark</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Palo Alto Firewalls</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Windows Security</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Linux Security</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Networking</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">IP Configuration</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Subnetting</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Network Management</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Cisco Packet Tracer</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Internship 2 -->
                 <div class="glass-card p-8 rounded-2xl transition duration-300">
                     <div class="flex flex-col md:flex-row md:items-center justify-between mb-6">
                         <div>
-                            <h3 class="text-2xl font-bold text-emerald-400">Network Security Intern</h3>
-                            <h4 class="text-xl text-white mb-2">NetTech Solutions</h4>
-                            <p class="text-slate-100">December 2023 – February 2024 (3 months)</p>
+                            <h3 class="text-2xl font-bold text-emerald-400">Software Testing &amp; Web Development Internship</h3>
+                            <h4 class="text-xl text-white mb-2">Tiny Suprices, Chennai</h4>
+                            <p class="text-slate-100">Duration: November 2026 – Present</p>
+                            <p class="text-slate-100 text-sm mt-1">Domain: Software Testing and Web Development</p>
                         </div>
                         <div class="mt-4 md:mt-0">
-                            <span class="px-4 py-2 bg-emerald-100 text-emerald-600 rounded-full font-semibold">Full-time</span>
+                            <span class="px-4 py-2 bg-emerald-100 text-emerald-700 rounded-full font-semibold">Internship 2</span>
                         </div>
                     </div>
-                    
-                    <p class="text-white mb-6">
-                        Focused on network security operations, gaining practical experience in network 
-                        hardening, security auditing, and intrusion detection systems.
-                    </p>
-                    
+
                     <div class="mb-6">
-                        <h4 class="font-bold mb-3 text-emerald-300">Key Responsibilities:</h4>
+                        <h4 class="font-bold mb-3 text-emerald-300">Work and Responsibilities:</h4>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Assisted with network security audits and compliance checks</span>
+                                <span>Performed website and functional testing</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Analyzed network packet captures using Wireshark for security incidents</span>
+                                <span>Identified UI issues and bugs</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Worked with IPS/IDS tools to detect and respond to network anomalies</span>
+                                <span>Worked on webpage content and layout organization</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Participated in network segmentation and access control implementation</span>
+                                <span>Analyzed project structure and workflows</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Assisted in VPN configuration and maintenance</span>
+                                <span>Evaluated website usability</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-emerald-300 mt-1 text-sm">&#x2713;</span>
-                                <span>Documented network security procedures and best practices</span>
+                                <span>Identified possible future improvements</span>
                             </li>
                         </ul>
                     </div>
-                    
+
                     <div>
-                        <h4 class="font-bold mb-3 text-blue-400">Technologies Used:</h4>
+                        <h4 class="font-bold mb-3 text-blue-400">Skills:</h4>
                         <div class="flex flex-wrap gap-3">
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Cisco IOS</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Wireshark</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Snort</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Nmap</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">OpenVPN</span>
-                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Network Monitoring</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Software Testing</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Website Testing</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">UI/UX Analysis</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">HTML</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">CSS</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">JavaScript</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Project Structure Analysis</span>
+                            <span class="px-3 py-1 bg-white/15 rounded-full text-sm text-slate-100 border border-white/10">Workflow Analysis</span>
                         </div>
                     </div>
                 </div>
@@ -1080,10 +1229,10 @@
                             </div>
                             <div>
                                 <h4 class="font-bold mb-1">GitHub</h4>
-                                <a href="https://github.com/Demonjokerwarrior" 
-                                   target="_blank" 
+                                <a href="https://github.com/Mila-1225"
+                                   target="_blank"
                                    class="text-blue-300 hover:text-blue-200">
-                                    github.com/Demonjokerwarrior
+                                    github.com/Mila-1225
                                 </a>
                                 <p class="text-slate-100 text-sm">View my projects and contributions</p>
                             </div>
@@ -1094,8 +1243,8 @@
                             </div>
                             <div>
                                 <h4 class="font-bold mb-1">Location</h4>
-                                <p class="text-slate-100">Cybersecurity Student</p>
-                                <p class="text-slate-100 text-sm">Available for remote opportunities</p>
+                                <p class="text-slate-100">Available for remote, hybrid, and onsite</p>
+                                <p class="text-slate-100 text-sm">Open to cybersecurity opportunities</p>
                             </div>
                         </div>
                     </div>
